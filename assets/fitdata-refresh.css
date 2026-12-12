@@ -70,12 +70,32 @@ button.tile[aria-selected="true"] { border-color: var(--accent); box-shadow: 0 0
 button.tile:focus-visible { outline: none; box-shadow: var(--focus-ring); }
 @media (hover: hover) and (pointer: fine) { button.tile:hover { border-color: var(--accent-text); transform: translateY(-1px); } }
 @media (prefers-reduced-motion: reduce) { .neu-shot, button.tile { transition: none; } }
-@media(max-width:960px) {
-  .neu-layout { grid-template-columns: minmax(0, 1fr); gap: 28px; }
-  .neu-phone { order: -1; }
+/* Phone in "new in 4.0": never taller than the screen below the nav, stays put while the tiles scroll */
+.neu-phone { position: sticky; top: 96px; align-self: start; }
+.neu-phone .iphone.lg { width: clamp(180px, calc((100svh - 128px) * 0.48), 286px); height: auto; aspect-ratio: 286 / 596; }
+.neu-layout { align-items: start; }
+@media(max-width:960px) { .neu-layout { gap: 32px; } }
+@media(max-width:760px) and (min-width:700px) { .tile-grid { grid-template-columns: minmax(0, 1fr); } }
+@media(max-width:699px) {
+  .neu-layout { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  .neu-phone { position: static; order: -1; }
+  .neu-phone .iphone.lg { width: 220px; }
   .tile-grid[role="tablist"] { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 12px; padding: 4px 4px 12px; margin: 0 -4px; -webkit-overflow-scrolling: touch; }
   .tile-grid[role="tablist"] .tile { flex: 0 0 min(78%, 300px); scroll-snap-align: center; }
 }
+/* 701–960 px (iPhone landscape, iPhone Duo open): feature rows stay two columns */
+@media(min-width:700px) and (max-width:960px) {
+  .feat-row { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 40px; }
+  .feat-row.flip .feat-phone-wrap { order: 1; }
+  .feat-row.flip .feat-text { order: 2; }
+  .feat-phone-wrap { min-height: 0; }
+  .feat-text h3 { font-size: 30px; }
+}
+/* The hero grows with its content below 960 px (base rule above fixes it to the screen height) */
+@media(max-width:960px) { .hero { height: auto; min-height: 100svh; } .hero-social { margin: 24px auto; } }
+/* Gallery phones scale instead of squashing in narrow columns */
+.current-gallery .iphone { height: auto; aspect-ratio: 286 / 596; }
 button.tile .tile-title { display: block; font-family: 'Gabarito', sans-serif; font-size: 19px; font-weight: 700; color: var(--text); margin-bottom: 6px; }
 button.tile .tile-text { display: block; font-family: 'Atkinson Hyperlegible', sans-serif; font-size: 16px; color: var(--text-2); line-height: 1.5; }
 button.tile[aria-selected="true"] .tile-title { color: var(--accent-text); }
+@media(min-width:700px) and (max-width:960px) { .iphone-watch-group { gap: 14px; } .iphone-watch-group .iphone.lg { width: 220px; height: auto; aspect-ratio: 286 / 596; } .iphone-watch-group .watch-mockup { width: 140px; } }

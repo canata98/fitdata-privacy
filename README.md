@@ -3,7 +3,7 @@
 ## FitData 4.0 refresh — December 12, 2026 (local, not published)
 
 Branch `fitdata-4.0-refresh`. Landing pages (DE/EN) rebuilt for 4.0: hero with a "new in 4.0"
-chip, "how it works" in three steps, a grid with the eight 4.0 highlights, eight feature rows
+chip, "how it works" in three steps, eight clickable 4.0 tiles that switch the phone screenshot (`assets/feature-tabs.js`), eight feature rows
 (planning, active workout + Watch, running plans, run analysis with running form, form pages,
 nutrition, sleep, coach / EN weight trend), refreshed gallery and FAQ (account, Apple Health,
 AI consent). Screenshots come from `02-Screenshots/4.0` and live in `assets/fitdata-40/`, with

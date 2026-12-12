@@ -507,6 +507,294 @@
       ]
     },
     {
+      "source": "/Users/canata/FitData - Weiteres/02-Screenshots/4.0/02-Form/DE/NutritionBalance_Overview_DE.png",
+      "source_sha256": "4651c10434d90ab0c79ad906db2aa1e52fbc173c04657b0eaf6e599803fba7e8",
+      "source_dimensions": [
+        1206,
+        2622
+      ],
+      "language": "de",
+      "screen": "NutritionBalance_Overview",
+      "outputs": [
+        {
+          "path": "assets/fitdata-40/de/NutritionBalance_Overview-600.webp",
+          "sha256": "93c31832df685c97d447299378365c9e593405c75735897c59c0c72cfb7a2f1f",
+          "dimensions": [
+            600,
+            1304
+          ]
+        },
+        {
+          "path": "assets/fitdata-40/de/NutritionBalance_Overview-600.png",
+          "sha256": "b82792d6eda32b114ddecebd8e73c28b2e02020059e6731ed4805f8e84088baa",
+          "dimensions": [
+            600,
+            1304
+          ]
+        },
+        {
+          "path": "assets/fitdata-40/de/NutritionBalance_Overview-1200.webp",
+          "sha256": "1962dc2226b7c79a3e09387aab7d58fbf4e030bb10c6c873b88867123f68036f",
+          "dimensions": [
+            1200,
+            2609
+          ]
+        }
+      ]
+    },
+    {
+      "source": "/Users/canata/FitData - Weiteres/02-Screenshots/4.0/01-Home/DE/Home_Pager2_DE.png",
+      "source_sha256": "5890c53699042a99dceda00abb5a3833c23dde4433beff52c6dfd9d94c829ff1",
+      "source_dimensions": [
+        1206,
+        2622
+      ],
+      "language": "de",
+      "screen": "Home_Pager2",
+      "outputs": [
+        {
+          "path": "assets/fitdata-40/de/Home_Pager2-600.webp",
+          "sha256": "07f1964c84590eddf528fdde365f0fadedb98375dae1222a127589dc5dfb667e",
+          "dimensions": [
+            600,
+            1304
+          ]
+        },
+        {
+          "path": "assets/fitdata-40/de/Home_Pager2-600.png",
+          "sha256": "7f6a24fdd0bbc5809d483f41efb5dcb5bbc0024f4b97077ae48fa7535fc486f1",
+          "dimensions": [
+            600,
+            1304
+          ]
+        },
+        {
+          "path": "assets/fitdata-40/de/Home_Pager2-1200.webp",
+          "sha256": "ec71a13d43362cbb9273beb6e655990449ebcf5f6615d6bd6e00943911d319e0",
+          "dimensions": [
+            1200,
+            2609
+          ]
+        }
+      ]
+    },
+    {
+      "source": "/Users/canata/FitData - Weiteres/02-Screenshots/4.0/05-Ernaehrung/DE/Nutrition_AddFoodSearch_DE.png",
+      "source_sha256": "ade157e82379e032c3a81e8327dc13d91c1afffd95b7eb100ee4b9f754780909",
+      "source_dimensions": [
+        1206,
+        2622
+      ],
+      "language": "de",
+      "screen": "Nutrition_AddFoodSearch",
+      "outputs": [
+        {
+          "path": "assets/fitdata-40/de/Nutrition_AddFoodSearch-600.webp",
+          "sha256": "6ac65b3558c401a711bea696e48b4607d11b204203b1ccac2cfafdc87475c9bb",
+          "dimensions": [
+            600,
+            1304
+          ]
+        },
+        {
+          "path": "assets/fitdata-40/de/Nutrition_AddFoodSearch-600.png",
+          "sha256": "8ef46feb114cfd4a346cca674a16ab95b78d25fe734af43cbeafad3f67c7dc27",
+          "dimensions": [
+            600,
+            1304
+          ]
+        },
+        {
+          "path": "assets/fitdata-40/de/Nutrition_AddFoodSearch-1200.webp",
+          "sha256": "35e9e9b6764b82b59ec80714c2dba0db9156d2a277f1c8c2adfbe40cd214b167",
+          "dimensions": [
+            1200,
+            2609
+          ]
+        }
+      ]
+    },
+    {
+      "source": "/Users/canata/FitData - Weiteres/02-Screenshots/4.0/02-Form/DE/TrainingForm_Muscles_DE.png",
+      "source_sha256": "9c980db629f16744d84cda9c824181aa1fddbd2a142eaa7ea962f2aa457d31f4",
+      "source_dimensions": [
+        1206,
+        2622
+      ],
+      "language": "de",
+      "screen": "TrainingForm_Muscles",
+      "outputs": [
+        {
+          "path": "assets/fitdata-40/de/TrainingForm_Muscles-600.webp",
+          "sha256": "71766fd22e4d798b15e5a89179d664b901bf930397aaad11a49f5277d5e04c0e",
+          "dimensions": [
+            600,
+            1304
+          ]
+        },
+        {
+          "path": "assets/fitdata-40/de/TrainingForm_Muscles-600.png",
+          "sha256": "653c518f1e27732151d9758cd7833309f685dfcd3c952bf52a4b657f4410985c",
+          "dimensions": [
+            600,
+            1304
+          ]
+        },
+        {
+          "path": "assets/fitdata-40/de/TrainingForm_Muscles-1200.webp",
+          "sha256": "e263241ef0a7f837bdd8b19f7043318d5261f1f7ee9890dd269860335499d12d",
+          "dimensions": [
+            1200,
+            2609
+          ]
+        }
+      ]
+    },
+    {
+      "source": "/Users/canata/FitData - Weiteres/02-Screenshots/4.0/04-Lauf/DE/Run_Performance_DE.png",
+      "source_sha256": "a94f708511d89b80d6df8a88b50a4650c832b7105a1318929b40c45e65f2f619",
+      "source_dimensions": [
+        1206,
+        2622
+      ],
+      "language": "de",
+      "screen": "Run_Performance",
+      "outputs": [
+        {
+          "path": "assets/fitdata-40/de/Run_Performance-600.webp",
+          "sha256": "bb16b8edbe67f322d3eb953f9c5d0f879ec83b3f4d616126362f1ae2b2628e3a",
+          "dimensions": [
+            600,
+            1304
+          ]
+        },
+        {
+          "path": "assets/fitdata-40/de/Run_Performance-600.png",
+          "sha256": "fd87cac7283885d5b679bd59d1ea0a0eb97f2a6ed6572ac0006a377f63fcfc00",
+          "dimensions": [
+            600,
+            1304
+          ]
+        },
+        {
+          "path": "assets/fitdata-40/de/Run_Performance-1200.webp",
+          "sha256": "c43087ba3bf32440a9943b40d2d7e14e30caf126851662acf95992d951c0134d",
+          "dimensions": [
+            1200,
+            2609
+          ]
+        }
+      ]
+    },
+    {
+      "source": "/Users/canata/FitData - Weiteres/02-Screenshots/4.0/02-Form/DE/Load_DE.png",
+      "source_sha256": "271437c267915e364737fc09305ff877314ce7af312aaba1586f92e7fd79b797",
+      "source_dimensions": [
+        1206,
+        2622
+      ],
+      "language": "de",
+      "screen": "Load",
+      "outputs": [
+        {
+          "path": "assets/fitdata-40/de/Load-600.webp",
+          "sha256": "3028d43e2a8bfa44ec3e619ab0bb6ad9164605dadb6f268b85fbb9f39dcde137",
+          "dimensions": [
+            600,
+            1304
+          ]
+        },
+        {
+          "path": "assets/fitdata-40/de/Load-600.png",
+          "sha256": "a6f725ff3ceddedb623f029a4d3abfc190ee2bcf9ce5294875d28a8484374961",
+          "dimensions": [
+            600,
+            1304
+          ]
+        },
+        {
+          "path": "assets/fitdata-40/de/Load-1200.webp",
+          "sha256": "423588fd74954cce4deb637a3b7d25588517b82c7f17b2f776f8127ec566d6b0",
+          "dimensions": [
+            1200,
+            2609
+          ]
+        }
+      ]
+    },
+    {
+      "source": "/Users/canata/FitData - Weiteres/02-Screenshots/4.0/01-Home/DE/Workouts_Analysis_DE.png",
+      "source_sha256": "85cea062aa9eec5fae8a9a8963597445eca2f6f7af21790427524046387d0b73",
+      "source_dimensions": [
+        1206,
+        2622
+      ],
+      "language": "de",
+      "screen": "Workouts_Analysis",
+      "outputs": [
+        {
+          "path": "assets/fitdata-40/de/Workouts_Analysis-600.webp",
+          "sha256": "c0bb4228583bceadac480faaacad14795f1692a10863cada71ad58dc602d585c",
+          "dimensions": [
+            600,
+            1304
+          ]
+        },
+        {
+          "path": "assets/fitdata-40/de/Workouts_Analysis-600.png",
+          "sha256": "04d7117d5b08bf27e04dfefe2a3af7983d9b9dbd064ad7b2dba5148ceccced27",
+          "dimensions": [
+            600,
+            1304
+          ]
+        },
+        {
+          "path": "assets/fitdata-40/de/Workouts_Analysis-1200.webp",
+          "sha256": "834a741492c80c0decb0ddee42cda49a1cf90e7181a5d1941b0f774e66eacc2e",
+          "dimensions": [
+            1200,
+            2609
+          ]
+        }
+      ]
+    },
+    {
+      "source": "/Users/canata/FitData - Weiteres/02-Screenshots/4.0/07-Einstellungen/DE/Settings_HeartRateZones_DE.png",
+      "source_sha256": "6311df79f8308eb640cd45405f0ef492bc16212dc10e386f00eb437afa5f80b9",
+      "source_dimensions": [
+        1206,
+        2622
+      ],
+      "language": "de",
+      "screen": "Settings_HeartRateZones",
+      "outputs": [
+        {
+          "path": "assets/fitdata-40/de/Settings_HeartRateZones-600.webp",
+          "sha256": "fb4d72d82ed09b23dbefe1ba6e44ddafbbb6daa7d7ebc1815246a7e8650c03c8",
+          "dimensions": [
+            600,
+            1304
+          ]
+        },
+        {
+          "path": "assets/fitdata-40/de/Settings_HeartRateZones-600.png",
+          "sha256": "31d0e73d98a9ff3b0d11af297902a00823d23ca63d31b06f277d8e99e08bf574",
+          "dimensions": [
+            600,
+            1304
+          ]
+        },
+        {
+          "path": "assets/fitdata-40/de/Settings_HeartRateZones-1200.webp",
+          "sha256": "63c350bb28002fb4eee2cdf94b1ac5b031064ccf0ad9bf3a58ba190eab59e1b4",
+          "dimensions": [
+            1200,
+            2609
+          ]
+        }
+      ]
+    },
+    {
       "source": "/Users/canata/FitData - Weiteres/02-Screenshots/4.0/01-Home/EN/Home_Overview_EN.png",
       "source_sha256": "90a761a953ed39360aa510b8dae06f33ecd479541022ac73ebf2eacca6f79e54",
       "source_dimensions": [
@@ -967,6 +1255,294 @@
         {
           "path": "assets/fitdata-40/en/Nutrition_Weight-1200.webp",
           "sha256": "080583411a05672e1dc1df6bdb789fff252922280676d10c85433662f3753a0a",
+          "dimensions": [
+            1200,
+            2609
+          ]
+        }
+      ]
+    },
+    {
+      "source": "/Users/canata/FitData - Weiteres/02-Screenshots/4.0/02-Form/EN/NutritionBalance_Overview_EN.png",
+      "source_sha256": "19e2897ff5ac5207b5fe0e0e2d06b03d437234ce00d05b12f888b373682fd38d",
+      "source_dimensions": [
+        1206,
+        2622
+      ],
+      "language": "en",
+      "screen": "NutritionBalance_Overview",
+      "outputs": [
+        {
+          "path": "assets/fitdata-40/en/NutritionBalance_Overview-600.webp",
+          "sha256": "9e0df769fcabe60526f2e5c5eb6e2eef6b1fcabd9b2f056a1f9d301f15a0adb9",
+          "dimensions": [
+            600,
+            1304
+          ]
+        },
+        {
+          "path": "assets/fitdata-40/en/NutritionBalance_Overview-600.png",
+          "sha256": "e2a4bd9fa9e9465e39ec87c27a9bb65402b9cf6157dca5c8c19f9e35975230fc",
+          "dimensions": [
+            600,
+            1304
+          ]
+        },
+        {
+          "path": "assets/fitdata-40/en/NutritionBalance_Overview-1200.webp",
+          "sha256": "eb6d392a5afaa1850e728cd54b0ad610627af532a212eed9be93652ff665d7f4",
+          "dimensions": [
+            1200,
+            2609
+          ]
+        }
+      ]
+    },
+    {
+      "source": "/Users/canata/FitData - Weiteres/02-Screenshots/4.0/01-Home/EN/Home_Pager2_EN.png",
+      "source_sha256": "ee57f8df8a4327de2d3d96d8e3494738d685f7c2daf62f7438e3df2cbda22548",
+      "source_dimensions": [
+        1206,
+        2622
+      ],
+      "language": "en",
+      "screen": "Home_Pager2",
+      "outputs": [
+        {
+          "path": "assets/fitdata-40/en/Home_Pager2-600.webp",
+          "sha256": "69dc549d1931b05f665b0ba596b279a756d60aaab3c2dad59901b4c7bbed4935",
+          "dimensions": [
+            600,
+            1304
+          ]
+        },
+        {
+          "path": "assets/fitdata-40/en/Home_Pager2-600.png",
+          "sha256": "bfec08540cc6fc8937e6e561f142ad54b137b96fb23def7d1ed08969f343a496",
+          "dimensions": [
+            600,
+            1304
+          ]
+        },
+        {
+          "path": "assets/fitdata-40/en/Home_Pager2-1200.webp",
+          "sha256": "af810bc4faebd1517558668483b39bd7aefe494b8a08b6cfee899d6aa555c1fb",
+          "dimensions": [
+            1200,
+            2609
+          ]
+        }
+      ]
+    },
+    {
+      "source": "/Users/canata/FitData - Weiteres/02-Screenshots/4.0/05-Ernaehrung/EN/Nutrition_AddFoodSearch_EN.png",
+      "source_sha256": "3913030099d3dc7d4ceca20890d7ec2a557cd25f1dcc0d3c095e09523fcac562",
+      "source_dimensions": [
+        1206,
+        2622
+      ],
+      "language": "en",
+      "screen": "Nutrition_AddFoodSearch",
+      "outputs": [
+        {
+          "path": "assets/fitdata-40/en/Nutrition_AddFoodSearch-600.webp",
+          "sha256": "a754ec5f793aa4cf94ec1af27c8e376f16a87fee6a1e4980b19be0cf5d69a427",
+          "dimensions": [
+            600,
+            1304
+          ]
+        },
+        {
+          "path": "assets/fitdata-40/en/Nutrition_AddFoodSearch-600.png",
+          "sha256": "f15b0bd9bb14dffd5a80c44c7fd3e63802884353d7fa296c5dd412a1f12dd38d",
+          "dimensions": [
+            600,
+            1304
+          ]
+        },
+        {
+          "path": "assets/fitdata-40/en/Nutrition_AddFoodSearch-1200.webp",
+          "sha256": "96d21d112d479ec4bfa91037f06144f6d30eb934b1c84bb305de28a3d2f9c0a1",
+          "dimensions": [
+            1200,
+            2609
+          ]
+        }
+      ]
+    },
+    {
+      "source": "/Users/canata/FitData - Weiteres/02-Screenshots/4.0/02-Form/EN/TrainingForm_Muscles_EN.png",
+      "source_sha256": "109ce12afd81491771e142c5befd8207703edc4deba5206c9bb57d232bc151c1",
+      "source_dimensions": [
+        1206,
+        2622
+      ],
+      "language": "en",
+      "screen": "TrainingForm_Muscles",
+      "outputs": [
+        {
+          "path": "assets/fitdata-40/en/TrainingForm_Muscles-600.webp",
+          "sha256": "13b40509659f1186dec50beb57648aad80d0c013d7fdbc0ea9a8f71554805f62",
+          "dimensions": [
+            600,
+            1304
+          ]
+        },
+        {
+          "path": "assets/fitdata-40/en/TrainingForm_Muscles-600.png",
+          "sha256": "8a4384fcccfa567bb292641e666943167c20af309f3ed922dad55b76369da123",
+          "dimensions": [
+            600,
+            1304
+          ]
+        },
+        {
+          "path": "assets/fitdata-40/en/TrainingForm_Muscles-1200.webp",
+          "sha256": "e86af5d0672540de61420efe61c43816dfcfab7273cbf1d382d198b773e3cad6",
+          "dimensions": [
+            1200,
+            2609
+          ]
+        }
+      ]
+    },
+    {
+      "source": "/Users/canata/FitData - Weiteres/02-Screenshots/4.0/04-Lauf/EN/Run_Performance_EN.png",
+      "source_sha256": "e307d8fe494eb20dbeacbc684aa074c2af476ae279976267b44e99edc6939cab",
+      "source_dimensions": [
+        1206,
+        2622
+      ],
+      "language": "en",
+      "screen": "Run_Performance",
+      "outputs": [
+        {
+          "path": "assets/fitdata-40/en/Run_Performance-600.webp",
+          "sha256": "f1cc3046102ccdd2eed19d04c96399f9159cf470a49390197353b423fb9a7df4",
+          "dimensions": [
+            600,
+            1304
+          ]
+        },
+        {
+          "path": "assets/fitdata-40/en/Run_Performance-600.png",
+          "sha256": "cb509c726a8c9bda9918277377c22131abd2e1c5a560db178631d8373268500a",
+          "dimensions": [
+            600,
+            1304
+          ]
+        },
+        {
+          "path": "assets/fitdata-40/en/Run_Performance-1200.webp",
+          "sha256": "d65e603d1fba7d0e4a43c722d2c4766a06a52e256c661e01358a0319a59d2f0e",
+          "dimensions": [
+            1200,
+            2609
+          ]
+        }
+      ]
+    },
+    {
+      "source": "/Users/canata/FitData - Weiteres/02-Screenshots/4.0/02-Form/EN/Load_EN.png",
+      "source_sha256": "30426a66da1771033c32486b2aac74e1b1b5ee35fe5ca61aadf04c1c3e5625c2",
+      "source_dimensions": [
+        1206,
+        2622
+      ],
+      "language": "en",
+      "screen": "Load",
+      "outputs": [
+        {
+          "path": "assets/fitdata-40/en/Load-600.webp",
+          "sha256": "6b03cac586645c01c5a89a0ef83551d2f78b25286da389c4833fc6d04c436b6f",
+          "dimensions": [
+            600,
+            1304
+          ]
+        },
+        {
+          "path": "assets/fitdata-40/en/Load-600.png",
+          "sha256": "a8b4ed52f9458cd109827d97497396deef4dc041a302e19d2d73abe555e35557",
+          "dimensions": [
+            600,
+            1304
+          ]
+        },
+        {
+          "path": "assets/fitdata-40/en/Load-1200.webp",
+          "sha256": "dbcdc4967d82d2be4280d105e268b37e36b7ff16f7b0205cc4b814ce1b24b098",
+          "dimensions": [
+            1200,
+            2609
+          ]
+        }
+      ]
+    },
+    {
+      "source": "/Users/canata/FitData - Weiteres/02-Screenshots/4.0/01-Home/EN/Workouts_Analysis_EN.png",
+      "source_sha256": "d11595bf6db6a0cedf1d9577ad3a27a77de9af99cec7df9948f5ff2a473fe453",
+      "source_dimensions": [
+        1206,
+        2622
+      ],
+      "language": "en",
+      "screen": "Workouts_Analysis",
+      "outputs": [
+        {
+          "path": "assets/fitdata-40/en/Workouts_Analysis-600.webp",
+          "sha256": "cbd4c9aa868e76f6f40d39a5f780b1c6994b572002bedc0b19bc0c0446845558",
+          "dimensions": [
+            600,
+            1304
+          ]
+        },
+        {
+          "path": "assets/fitdata-40/en/Workouts_Analysis-600.png",
+          "sha256": "49c08b1cc7fc22905f330e8eb14643c4ee6108b3b61013233f28f6592159bb02",
+          "dimensions": [
+            600,
+            1304
+          ]
+        },
+        {
+          "path": "assets/fitdata-40/en/Workouts_Analysis-1200.webp",
+          "sha256": "b87e3cf63da7801f8022efc07eaa905c3097e9548194dd70c37a87bc543b15a6",
+          "dimensions": [
+            1200,
+            2609
+          ]
+        }
+      ]
+    },
+    {
+      "source": "/Users/canata/FitData - Weiteres/02-Screenshots/4.0/07-Einstellungen/EN/Settings_HeartRateZones_EN.png",
+      "source_sha256": "22cecfe0f0541ea403de47964be2acb2304e66b56cf332fa8c0fb53501333c8d",
+      "source_dimensions": [
+        1206,
+        2622
+      ],
+      "language": "en",
+      "screen": "Settings_HeartRateZones",
+      "outputs": [
+        {
+          "path": "assets/fitdata-40/en/Settings_HeartRateZones-600.webp",
+          "sha256": "4c47f854e7cc61a5bfa223d485c1afadb0bffbfca8614462ca5ce2d07c5a867e",
+          "dimensions": [
+            600,
+            1304
+          ]
+        },
+        {
+          "path": "assets/fitdata-40/en/Settings_HeartRateZones-600.png",
+          "sha256": "5c1bb7c96a8088213b0353c4780ae52b9d4813437c1dc3969f1f4d6ce683c481",
+          "dimensions": [
+            600,
+            1304
+          ]
+        },
+        {
+          "path": "assets/fitdata-40/en/Settings_HeartRateZones-1200.webp",
+          "sha256": "919ab47c963bd75b1f29698b3cf2bfe8ef2777ae7576f4ca50e995d8f05f854d",
           "dimensions": [
             1200,
             2609

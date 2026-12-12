@@ -3,22 +3,22 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>FitData — Progress, made visible</title>
-  <meta name="description" content="Plan workouts and structured runs, log food and macros, and follow your progress. FitData for iPhone, iPhone Duo and Apple Watch." />
+  <title>FitData – Workout, Running & Nutrition Tracker</title>
+  <meta name="description" content="Plan strength workouts and runs, log food by photo, barcode or voice, and see in your training form, running form and nutrition balance where you stand. For iPhone and Apple Watch." />
   <link rel="canonical" href="https://fitdata.app/index.html" />
   <link rel="alternate" hreflang="en" href="https://fitdata.app/index.html" />
   <link rel="alternate" hreflang="de" href="https://fitdata.app/index-de.html" />
   <link rel="alternate" hreflang="x-default" href="https://fitdata.app/index.html" />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="en_US" />
-  <meta property="og:title" content="FitData — Progress, made visible" />
-  <meta property="og:description" content="Plan workouts and structured runs, log food and macros, and follow your progress. FitData for iPhone, iPhone Duo and Apple Watch." />
+  <meta property="og:title" content="FitData – Workout, Running & Nutrition Tracker" />
+  <meta property="og:description" content="Plan strength workouts and runs, log food by photo, barcode or voice, and see in your training form, running form and nutrition balance where you stand. For iPhone and Apple Watch." />
   <meta property="og:url" content="https://fitdata.app/index.html" />
-  <meta property="og:image" content="https://fitdata.app/assets/og-image.png" />
+  <meta property="og:image" content="https://fitdata.app/assets/fitdata-40/og-image-en.png" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="FitData — Progress, made visible" />
-  <meta name="twitter:description" content="Plan workouts and structured runs, log food and macros, and follow your progress. FitData for iPhone, iPhone Duo and Apple Watch." />
-  <meta name="twitter:image" content="https://fitdata.app/assets/og-image.png" />
+  <meta name="twitter:title" content="FitData – Workout, Running & Nutrition Tracker" />
+  <meta name="twitter:description" content="Plan strength workouts and runs, log food by photo, barcode or voice, and see in your training form, running form and nutrition balance where you stand. For iPhone and Apple Watch." />
+  <meta name="twitter:image" content="https://fitdata.app/assets/fitdata-40/og-image-en.png" />
   <link rel="icon" type="image/png" href="assets/FitData_AppIcon-iOS-Default-1024x1024@1x.png" />
   <link rel="preload" href="assets/fonts/gabarito-400.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="assets/fonts/atkinson-400.woff2" as="font" type="font/woff2" crossorigin />
@@ -46,39 +46,47 @@
       "name": "What can I use offline?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Saved plans, workout logging, cached food search, and your local diary are available offline. Synchronization, cloud AI, and uncached product lookups need a connection."
+        "text": "Saved plans, workout logging, cached food search and your local diary work offline. Syncing, cloud AI and product data that isn’t cached yet need a connection."
       }
     },
     {
       "@type": "Question",
-      "name": "What's included in FitData Pro?",
+      "name": "Do I need an account?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Pro adds a larger monthly AI allowance and premium planning and analysis features. Meal photo recognition is a Pro feature with a limited free trial. See the subscription screen in the app for current limits and offers."
+        "text": "No. You can use FitData as a guest; your data then stays on your device. With an account it syncs between your devices."
       }
     },
     {
       "@type": "Question",
-      "name": "Can I track food and weight?",
+      "name": "What’s included in FitData Pro?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Log foods and meals, review calories and macros, set nutrition targets, and follow your weight history. AI suggestions are reviewed before saving."
+        "text": "Pro adds a larger monthly AI allowance and extra planning and analysis features. Meal photo recognition is a Pro feature with a limited number of free tries. See the subscription screen in the app for current limits and offers."
       }
     },
     {
       "@type": "Question",
-      "name": "How does Apple Health integration work?",
+      "name": "Can I track nutrition and weight?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "With your permission, FitData reads supported activity and health data and saves workouts and nutrition entries to Apple Health. Available data depends on your permissions and recording devices."
+        "text": "Yes. Log meals by photo, barcode, voice or search, check calories and macros, set goals and follow your weight trend. You review AI suggestions before saving."
       }
     },
     {
       "@type": "Question",
-      "name": "How does AI processing work?",
+      "name": "How does Apple Health work?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Cloud chat and meal photo recognition use Google Gemini and require a connection. Some supported tasks run with Apple Intelligence when available. HealthKit measurements stay out of Gemini requests. See the Privacy Policy for details."
+        "text": "With your permission, FitData reads activity, workouts, sleep and vitals such as resting heart rate and HRV, and writes workouts, runs, weight and nutrition back. Sleep and daily form are analyzed on your iPhone."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How are AI requests handled?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The coach and meal photos use Google Gemini and need a connection. Some tasks run with Apple Intelligence on your device or in Apple’s Private Cloud Compute. Health values such as sleep, resting heart rate or weight are sent to Gemini only if you explicitly agree in the app, and you can withdraw that at any time. Details are in the privacy policy."
       }
     },
     {
@@ -86,7 +94,7 @@
       "name": "Does FitData support iPhone Duo?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. FitData 3.4 adapts its dashboards to the inner display, with related cards shown side by side. The video above shows the app running in the iPhone Duo simulator."
+        "text": "Yes. FitData adapts its overviews to the inner display and shows related cards side by side. The video above shows FitData 3.4 in the iPhone Duo simulator."
       }
     },
     {
@@ -416,7 +424,7 @@
       if (preferred === 'de') window.location.replace('index-de.html');
     })();
   </script>
-  <link rel="stylesheet" href="assets/fitdata-refresh.css?v=20261016-3">
+  <link rel="stylesheet" href="assets/fitdata-refresh.css?v=20261212-1">
 </head>
 <body>
 
@@ -445,9 +453,10 @@
 <!-- ── HERO ── -->
 <section class="hero">
   <div class="hero-left">
+    <a class="new-chip" href="#neu">New: FitData 4.0 – the biggest update yet →</a>
     <span class="eyebrow">Training, running &amp; nutrition · iPhone &amp; Apple Watch</span>
     <h1>Your training.<br>Your runs.<br>Your nutrition.</h1>
-    <p>Build workout and running plans, track your sessions, and keep a food diary. See your activity, macros, and progress together in FitData.</p>
+    <p>Plan strength and running sessions, log food in seconds, and see at a glance where you stand: training form, running form, nutrition balance, sleep and daily form.</p>
     <div class="hero-btns">
       <a class="btn-primary" href="https://apps.apple.com/us/app/fitdata-workout-app/id6740706351" target="_blank" rel="noopener">
         <img src="assets/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg" alt="Download on the App Store" />
@@ -474,397 +483,69 @@
 
   <div class="hero-right">
     <div class="hero-phones">
-      <!-- Back phone (Run plan) — slightly lower = appears behind -->
-      <div class="hero-phone-back">
-        <div class="iphone lg">
-          <div class="iphone-di"></div>
-          <div class="iphone-inner">
-            <picture><source type="image/webp" srcset="assets/fitdata-2026/en/Run_RunPlan-600.webp 600w, assets/fitdata-2026/en/Run_RunPlan-1200.webp 1200w" sizes="(max-width: 600px) 70vw, 320px"><img src="assets/fitdata-2026/en/Run_RunPlan-600.png" width="600" height="1304" alt="Running plan with scheduled and completed sessions" loading="eager" decoding="async" fetchpriority="high"></picture>
-          </div>
-        </div>
-      </div>
-      <!-- Front phone (Workout start) -->
-      <div class="hero-phone-front">
-        <div class="iphone lg">
-          <div class="iphone-di"></div>
-          <div class="iphone-inner">
-            <picture><source type="image/webp" srcset="assets/fitdata-2026/en/Workout_Home-600.webp 600w, assets/fitdata-2026/en/Workout_Home-1200.webp 1200w" sizes="(max-width: 600px) 70vw, 320px"><img src="assets/fitdata-2026/en/Workout_Home-600.png" width="600" height="1304" alt="Workout" loading="eager" decoding="async" fetchpriority="high"></picture>
-          </div>
-        </div>
-      </div>
+      <div class="hero-phone-back"><div class="iphone lg"><div class="iphone-di"></div><div class="iphone-inner"><picture><source type="image/webp" srcset="assets/fitdata-40/en/Run_Detail1-600.webp 600w, assets/fitdata-40/en/Run_Detail1-1200.webp 1200w" sizes="(max-width: 600px) 70vw, 320px"><img src="assets/fitdata-40/en/Run_Detail1-600.png" width="600" height="1304" alt="Run with map and the “faster than usual” comparison" loading="eager" decoding="async" fetchpriority="high"></picture></div></div></div>
+      <div class="hero-phone-front"><div class="iphone lg"><div class="iphone-di"></div><div class="iphone-inner"><picture><source type="image/webp" srcset="assets/fitdata-40/en/Home_Overview-600.webp 600w, assets/fitdata-40/en/Home_Overview-1200.webp 1200w" sizes="(max-width: 600px) 70vw, 320px"><img src="assets/fitdata-40/en/Home_Overview-600.png" width="600" height="1304" alt="Overview with today’s steps compared with a typical day" loading="eager" decoding="async" fetchpriority="high"></picture></div></div></div>
     </div>
   </div>
 </section>
 
-<!-- ── MEET FITDATA ── -->
-<div class="zoom-section" id="zoom-section">
-  <div class="zoom-sticky" id="zoom-sticky">
-    <p class="zoom-headline" id="zoom-headline">Meet FitData</p>
-    <div class="zoom-phones" id="zoom-phones">
-
-      <!-- Left: Exercise Performance — md size -->
-      <div class="side-wrap">
-        <div class="iphone md">
-          <div class="iphone-di"></div>
-          <div class="iphone-inner">
-            <picture><source type="image/webp" srcset="assets/fitdata-2026/en/Workout_ExercisePerformance-600.webp 600w, assets/fitdata-2026/en/Workout_ExercisePerformance-1200.webp 1200w" sizes="(max-width: 600px) 70vw, 320px"><img src="assets/fitdata-2026/en/Workout_ExercisePerformance-600.png" width="600" height="1304" alt="Exercise Performance" loading="lazy" decoding="async"></picture>
-          </div>
-        </div>
-      </div>
-
-      <!-- Center: Workout Home — lg (same as feature phones) -->
-      <div class="iphone lg">
-        <div class="iphone-di"></div>
-        <div class="iphone-inner">
-          <picture><source type="image/webp" srcset="assets/fitdata-2026/en/Workout_Home-600.webp 600w, assets/fitdata-2026/en/Workout_Home-1200.webp 1200w" sizes="(max-width: 600px) 70vw, 320px"><img src="assets/fitdata-2026/en/Workout_Home-600.png" width="600" height="1304" alt="Workout" loading="lazy" decoding="async"></picture>
-        </div>
-      </div>
-
-      <!-- Right: Workout Detail — md size -->
-      <div class="side-wrap">
-        <div class="iphone md">
-          <div class="iphone-di"></div>
-          <div class="iphone-inner">
-            <picture><source type="image/webp" srcset="assets/fitdata-2026/en/Home_WorkoutDetail1-600.webp 600w, assets/fitdata-2026/en/Home_WorkoutDetail1-1200.webp 1200w" sizes="(max-width: 600px) 70vw, 320px"><img src="assets/fitdata-2026/en/Home_WorkoutDetail1-600.png" width="600" height="1304" alt="Workout Detail" loading="lazy" decoding="async"></picture>
-          </div>
-        </div>
-      </div>
-
-    </div>
+<!-- ── HOW IT WORKS ── -->
+<section class="steps-section" id="so-gehts">
+  <div class="steps-inner">
+    <div class="feat-header"><span class="label-tag">How it works</span><h2>Plan. Train.<br>See what it does.</h2></div>
+    <ol class="steps-grid reveal"><li class="step"><span class="step-num" aria-hidden="true">1</span><h3>Build a plan</h3><p>Put together a strength plan from exercises, sets and weights, or a running plan with intervals. Templates and the coach help you start.</p></li><li class="step"><span class="step-num" aria-hidden="true">2</span><h3>Start a session</h3><p>Train on iPhone or Apple Watch. Sets, rests, pace and route are tracked, even without a connection.</p></li><li class="step"><span class="step-num" aria-hidden="true">3</span><h3>See your progress</h3><p>Training form, running form and nutrition balance show where you stand and what comes next.</p></li></ol>
+    <p class="steps-note">Start as a guest, no account needed. We never use your health data for advertising and never sell it.</p>
   </div>
-</div>
+</section>
 
-<div style="height:1px; background: var(--border); margin: 0 80px;"></div>
-<!-- FitData current features: October 2026 -->
+<!-- ── NEW IN 4.0 ── -->
+<section class="new-section" id="neu">
+  <div class="steps-inner">
+    <div class="feat-header"><span class="label-tag">New in 4.0</span><h2>The biggest update yet.</h2><p>New form pages, sleep, food logging by voice and a new coach.</p></div>
+    <ul class="tile-grid reveal"><li class="tile"><h3>Form pages</h3><p>Training form, running form and nutrition balance with a month calendar and a scene for every state.</p></li><li class="tile"><h3>Sleep &amp; daily form</h3><p>Last night, sleep stages and sleep need, linked with resting heart rate, HRV and your training load.</p></li><li class="tile"><h3>Log food by voice</h3><p>Just say what you ate, also in pieces, slices, spoons and glasses.</p></li><li class="tile"><h3>Every lift vs. your plan</h3><p>Load, intensity and muscle groups per week, measured against your plan.</p></li><li class="tile"><h3>Runs by run type</h3><p>Trend, best values and what comes next for every kind of run.</p></li><li class="tile"><h3>Exercise demos</h3><p>For every standard exercise, offline and without stopping your music.</p></li><li class="tile"><h3>New coach chat</h3><p>With dictation and search. Ask about your week, your run or your food.</p></li><li class="tile"><h3>Widgets &amp; Siri</h3><p>“Your form” and “Last night”, Control Center, Live Activity, Siri and Spotlight.</p></li></ul>
+  </div>
+</section>
 <div class="features-section" id="features">
   <div class="features-inner">
-    <div class="feat-header">
-      <span class="label-tag">
-        Features
-      </span>
-      <h2>
-        A clearer view of your everyday progress.
-      </h2>
-      <p>
-        Plan your next session. Track what you do. See how it adds up.
-      </p>
-    </div>
+    <div class="feat-header"><span class="label-tag">Features</span><h2>Your progress. Clearer.</h2><p>Plan your next session. Log what you do. See how your effort pays off.</p></div>
     <section class="feat-row" id="feature-1">
-      <div class="feat-text">
-        <span class="tag">
-          Workout planning
-        </span>
-        <h3>
-          A plan for
-          <br>
-          every session.
-        </h3>
-        <p>
-          Build your own strength or calisthenics plan with exercises, sets, reps, weights, and rest times. Keep the next session ready to go.
-        </p>
-        <ul class="feat-bullets">
-          <li>
-            Your own plans and reusable templates
-          </li>
-          <li>
-            Different set types and exercise order
-          </li>
-          <li>
-            Exercise history and performance charts
-          </li>
-        </ul>
-      </div>
-      <div class="feat-phone-wrap">
-        <div class="iphone lg">
-          <div class="iphone-di">
-          </div>
-          <div class="iphone-inner">
-            <picture>
-              <source type="image/webp" srcset="assets/fitdata-2026/en/Workout_Plan-600.webp 600w, assets/fitdata-2026/en/Workout_Plan-1200.webp 1200w" sizes="(max-width: 600px) 70vw, 320px">
-              <img src="assets/fitdata-2026/en/Workout_Plan-600.png" width="600" height="1304" alt="Workout plan with exercises and prescribed sets" loading="lazy" decoding="async">
-            </picture>
-          </div>
-        </div>
-      </div>
+      <div class="feat-text"><span class="tag">Workout planning</span><h3>A plan for<br>every session.</h3><p>Build your strength or calisthenics plan with exercises, sets, reps and weights. FitData shows for each exercise whether to progress, hold or repeat.</p><ul class="feat-bullets"><li>Your own plans and reusable templates</li><li>Progress, hold or repeat for each exercise</li><li>Demos for every standard exercise</li></ul></div>
+      <div class="feat-phone-wrap"><div class="iphone lg"><div class="iphone-di"></div><div class="iphone-inner"><picture><source type="image/webp" srcset="assets/fitdata-40/en/Workout_Plan-600.webp 600w, assets/fitdata-40/en/Workout_Plan-1200.webp 1200w" sizes="(max-width: 600px) 70vw, 320px"><img src="assets/fitdata-40/en/Workout_Plan-600.png" width="600" height="1304" alt="Workout plan with exercises, sets and progress, hold and repeat hints" loading="lazy" decoding="async"></picture></div></div></div>
     </section>
     <section class="feat-row flip" id="feature-2">
-      <div class="feat-text">
-        <span class="tag">
-          Active training
-        </span>
-        <h3>
-          One set at a time.
-          <br>
-          Every session counts.
-        </h3>
-        <p>
-          Start a saved plan, record your sets, and use the rest timer between exercises. Track your workout on iPhone or Apple Watch.
-        </p>
-        <ul class="feat-bullets">
-          <li>
-            Weight and rep logging during your workout
-          </li>
-          <li>
-            Rest timer and session controls
-          </li>
-          <li>
-            Workout tracking on Apple Watch
-          </li>
-        </ul>
-      </div>
-      <div class="feat-phone-wrap">
-        <div class="iphone lg">
-          <div class="iphone-di">
-          </div>
-          <div class="iphone-inner">
-            <picture>
-              <source type="image/webp" srcset="assets/fitdata-2026/en/Workout_Active-600.webp 600w, assets/fitdata-2026/en/Workout_Active-1200.webp 1200w" sizes="(max-width: 600px) 70vw, 320px">
-              <img src="assets/fitdata-2026/en/Workout_Active-600.png" width="600" height="1304" alt="Active strength workout with set logging and rest timer" loading="lazy" decoding="async">
-            </picture>
-          </div>
-        </div>
-      </div>
+      <div class="feat-text"><span class="tag">Active workout</span><h3>Set by set.<br>Session by session.</h3><p>Start a plan, check off your sets and let the rest timer run. On iPhone, on Apple Watch and as a Live Activity on the Lock Screen.</p><ul class="feat-bullets"><li>Log weights and reps as you go</li><li>Rest timer and Live Activity</li><li>Workouts on Apple Watch</li></ul></div>
+      <div class="feat-phone-wrap"><div class="iphone-watch-group"><div class="iphone lg"><div class="iphone-di"></div><div class="iphone-inner"><picture><source type="image/webp" srcset="assets/fitdata-40/en/Workout_Active2-600.webp 600w, assets/fitdata-40/en/Workout_Active2-1200.webp 1200w" sizes="(max-width: 600px) 70vw, 320px"><img src="assets/fitdata-40/en/Workout_Active2-600.png" width="600" height="1304" alt="Active workout with completed sets and rest timer" loading="lazy" decoding="async"></picture></div></div><picture><source type="image/webp" srcset="assets/en/Watch_Workout_Active_EN-portrait.webp"><img class="watch-mockup" src="assets/en/Watch_Workout_Active_EN-portrait.png" width="600" height="940" alt="Active workout on Apple Watch" loading="lazy" decoding="async"></picture></div></div>
     </section>
     <section class="feat-row" id="feature-3">
-      <div class="feat-text">
-        <span class="tag">
-          Structured running
-        </span>
-        <h3>
-          Give your next run
-          <br>
-          a little structure.
-        </h3>
-        <p>
-          Plan easy runs, intervals, and longer sessions. Add warm-up, repeated effort and recovery phases, and a cool-down to suit your session.
-        </p>
-        <ul class="feat-bullets">
-          <li>
-            Running plans and scheduled sessions
-          </li>
-          <li>
-            Time and distance goals for phases
-          </li>
-          <li>
-            Live pace, distance, and duration
-          </li>
-        </ul>
-      </div>
-      <div class="feat-phone-wrap">
-        <div class="iphone lg">
-          <div class="iphone-di">
-          </div>
-          <div class="iphone-inner">
-            <picture>
-              <source type="image/webp" srcset="assets/fitdata-2026/en/Run_CreateSession-600.webp 600w, assets/fitdata-2026/en/Run_CreateSession-1200.webp 1200w" sizes="(max-width: 600px) 70vw, 320px">
-              <img src="assets/fitdata-2026/en/Run_CreateSession-600.png" width="600" height="1304" alt="Structured interval run editor with warm-up and repeating phases" loading="lazy" decoding="async">
-            </picture>
-          </div>
-        </div>
-      </div>
+      <div class="feat-text"><span class="tag">Running plans</span><h3>Give your next run<br>a structure.</h3><p>Plan easy runs, intervals and long runs with a warm-up, work and recovery phases and a cool-down.</p><ul class="feat-bullets"><li>Running plans with scheduled sessions</li><li>Time and distance goals for each phase</li><li>Live pace, distance, route and heart rate</li></ul></div>
+      <div class="feat-phone-wrap"><div class="iphone lg"><div class="iphone-di"></div><div class="iphone-inner"><picture><source type="image/webp" srcset="assets/fitdata-40/en/Run_RunPlan-600.webp 600w, assets/fitdata-40/en/Run_RunPlan-1200.webp 1200w" sizes="(max-width: 600px) 70vw, 320px"><img src="assets/fitdata-40/en/Run_RunPlan-600.png" width="600" height="1304" alt="Running plan with open and completed runs" loading="lazy" decoding="async"></picture></div></div></div>
     </section>
     <section class="feat-row flip" id="feature-4">
-      <div class="feat-text">
-        <span class="tag">
-          Live running
-        </span>
-        <h3>
-          Your route.
-          <br>
-          Your pace.
-        </h3>
-        <p>
-          Keep your route and running metrics in view while you run. Review the session afterwards, including splits and available heart-rate data.
-        </p>
-        <ul class="feat-bullets">
-          <li>
-            Live route, duration, distance, and pace
-          </li>
-          <li>
-            Pause and resume your session
-          </li>
-          <li>
-            Heart-rate tracking with Apple Watch
-          </li>
-        </ul>
-      </div>
-      <div class="feat-phone-wrap">
-        <div class="iphone lg">
-          <div class="iphone-di">
-          </div>
-          <div class="iphone-inner">
-            <picture>
-              <source type="image/webp" srcset="assets/fitdata-2026/en/Run_Active-600.webp 600w, assets/fitdata-2026/en/Run_Active-1200.webp 1200w" sizes="(max-width: 600px) 70vw, 320px">
-              <img src="assets/fitdata-2026/en/Run_Active-600.png" width="600" height="1304" alt="Active run showing the route and live running metrics" loading="lazy" decoding="async">
-            </picture>
-          </div>
-        </div>
-      </div>
+      <div class="feat-text"><span class="tag">Run analysis</span><h3>Faster than usual?<br>You see it right away.</h3><p>Every run is compared with your recent runs of the same kind, together with running form, heart rate zones and splits.</p><ul class="feat-bullets"><li>Compared with your recent runs of this kind</li><li>Running form with Apple Watch: cadence, ground contact, vertical oscillation, power</li><li>Heart rate zones, splits and route</li></ul></div>
+      <div class="feat-phone-wrap"><div class="iphone lg"><div class="iphone-di"></div><div class="iphone-inner"><picture><source type="image/webp" srcset="assets/fitdata-40/en/Run_Detail4-600.webp 600w, assets/fitdata-40/en/Run_Detail4-1200.webp 1200w" sizes="(max-width: 600px) 70vw, 320px"><img src="assets/fitdata-40/en/Run_Detail4-600.png" width="600" height="1304" alt="Run page with running form and heart rate zones" loading="lazy" decoding="async"></picture></div></div></div>
     </section>
     <section class="feat-row" id="feature-5">
-      <div class="feat-text">
-        <span class="tag">
-          History &amp; performance
-        </span>
-        <h3>
-          See the work
-          <br>
-          you put in.
-        </h3>
-        <p>
-          Browse past workouts and runs. Compare exercise performance, training consistency, and session details over time.
-        </p>
-        <ul class="feat-bullets">
-          <li>
-            Calendar and session history
-          </li>
-          <li>
-            Per-exercise performance trends
-          </li>
-          <li>
-            Run routes, splits, and heart-rate zones
-          </li>
-        </ul>
-      </div>
-      <div class="feat-phone-wrap">
-        <div class="iphone lg">
-          <div class="iphone-di">
-          </div>
-          <div class="iphone-inner">
-            <picture>
-              <source type="image/webp" srcset="assets/fitdata-2026/en/Workout_Performance-600.webp 600w, assets/fitdata-2026/en/Workout_Performance-1200.webp 1200w" sizes="(max-width: 600px) 70vw, 320px">
-              <img src="assets/fitdata-2026/en/Workout_Performance-600.png" width="600" height="1304" alt="Workout performance trends and exercise progress" loading="lazy" decoding="async">
-            </picture>
-          </div>
-        </div>
-      </div>
+      <div class="feat-text"><span class="tag">Your form</span><h3>Where you stand.<br>At a glance.</h3><p>Training form, running form and nutrition balance show whether you are on track: how often you train, how your weights develop, how much you run and whether your food fits your goal.</p><ul class="feat-bullets"><li>Month calendar with completed and missed sessions</li><li>Estimated max for each exercise</li><li>Load, intensity and muscle groups per week</li></ul></div>
+      <div class="feat-phone-wrap"><div class="iphone lg"><div class="iphone-di"></div><div class="iphone-inner"><picture><source type="image/webp" srcset="assets/fitdata-40/en/TrainingForm_Overview2-600.webp 600w, assets/fitdata-40/en/TrainingForm_Overview2-1200.webp 1200w" sizes="(max-width: 600px) 70vw, 320px"><img src="assets/fitdata-40/en/TrainingForm_Overview2-600.png" width="600" height="1304" alt="Training form with month calendar and estimated max per exercise" loading="lazy" decoding="async"></picture></div></div></div>
     </section>
     <section class="feat-row flip" id="nutrition">
-      <div class="feat-text">
-        <span class="tag">
-          Nutrition &amp; weight
-        </span>
-        <h3>
-          Meals, macros,
-          <br>
-          and the bigger picture.
-        </h3>
-        <p>
-          Keep a food diary by meal, track calories and macros, and follow your weight trend alongside your training.
-        </p>
-        <ul class="feat-bullets">
-          <li>
-            Search foods, scan barcodes, or add your own
-          </li>
-          <li>
-            Calories, protein, carbohydrates, and fat
-          </li>
-          <li>
-            Saved meals and weight history
-          </li>
-        </ul>
-      </div>
-      <div class="feat-phone-wrap">
-        <div class="iphone lg">
-          <div class="iphone-di">
-          </div>
-          <div class="iphone-inner">
-            <picture>
-              <source type="image/webp" srcset="assets/fitdata-2026/en/Nutrition_Home-600.webp 600w, assets/fitdata-2026/en/Nutrition_Home-1200.webp 1200w" sizes="(max-width: 600px) 70vw, 320px">
-              <img src="assets/fitdata-2026/en/Nutrition_Home-600.png" width="600" height="1304" alt="Nutrition overview with calorie streak, macro tiles, and weight trend" loading="lazy" decoding="async">
-            </picture>
-          </div>
-        </div>
-      </div>
+      <div class="feat-text"><span class="tag">Nutrition &amp; weight</span><h3>Log food.<br>In seconds.</h3><p>Take a photo of your meal, scan a barcode, say what you ate or search for it. Your nutrition balance shows how calories, macros and protein fit your training and your weight goal.</p><ul class="feat-bullets"><li>Camera, barcode, voice and search</li><li>Calories, macros and weight trend</li><li>Review AI suggestions before saving; photos with Pro, a few free</li></ul></div>
+      <div class="feat-phone-wrap"><div class="iphone lg"><div class="iphone-di"></div><div class="iphone-inner"><picture><source type="image/webp" srcset="assets/fitdata-40/en/Nutrition_AddFood-600.webp 600w, assets/fitdata-40/en/Nutrition_AddFood-1200.webp 1200w" sizes="(max-width: 600px) 70vw, 320px"><img src="assets/fitdata-40/en/Nutrition_AddFood-600.png" width="600" height="1304" alt="Add food with camera, barcode, voice and search" loading="lazy" decoding="async"></picture></div></div></div>
     </section>
-    <section class="feat-row" id="ai">
-      <div class="feat-text">
-        <span class="tag">
-          AI assistance
-        </span>
-        <h3>
-          Describe a meal.
-          <br>
-          Review before saving.
-        </h3>
-        <p>
-          Describe what you ate or use a meal photo. Check the suggested foods and portions before adding them to your diary. Ask the coach for help with workout and running plans.
-        </p>
-        <ul class="feat-bullets">
-          <li>
-            Editable food and portion review
-          </li>
-          <li>
-            Photo recognition with Pro; free trial allowance
-          </li>
-          <li>
-            Cloud AI needs an internet connection
-          </li>
-        </ul>
-      </div>
-      <div class="feat-phone-wrap">
-        <div class="iphone lg">
-          <div class="iphone-di">
-          </div>
-          <div class="iphone-inner">
-            <picture>
-              <source type="image/webp" srcset="assets/fitdata-2026/en/AI_FoodLog-600.webp 600w, assets/fitdata-2026/en/AI_FoodLog-1200.webp 1200w" sizes="(max-width: 600px) 70vw, 320px">
-              <img src="assets/fitdata-2026/en/AI_FoodLog-600.png" width="600" height="1304" alt="AI meal review with editable food portions before adding to the diary" loading="lazy" decoding="async">
-            </picture>
-          </div>
-        </div>
-      </div>
+    <section class="feat-row" id="sleep">
+      <div class="feat-text"><span class="tag">Sleep &amp; recovery</span><h3>How well<br>you slept.</h3><p>FitData reads your sleep from Apple Health and shows sleep stages, your sleep need and how regularly you sleep. Daily form links sleep, resting heart rate and HRV with your training load.</p><ul class="feat-bullets"><li>Sleep stages and sleep need</li><li>Daily form from recovery and load</li><li>Analyzed on your iPhone</li></ul></div>
+      <div class="feat-phone-wrap"><div class="iphone lg"><div class="iphone-di"></div><div class="iphone-inner"><picture><source type="image/webp" srcset="assets/fitdata-40/en/Sleep_Overview-600.webp 600w, assets/fitdata-40/en/Sleep_Overview-1200.webp 1200w" sizes="(max-width: 600px) 70vw, 320px"><img src="assets/fitdata-40/en/Sleep_Overview-600.png" width="600" height="1304" alt="Sleep page with sleep duration, stages and sleep need" loading="lazy" decoding="async"></picture></div></div></div>
+    </section>
+    <section class="feat-row flip" id="weight">
+      <div class="feat-text"><span class="tag">Weight trend</span><h3>Your trend,<br>not the noise.</h3><p>Daily weigh-ins go up and down. FitData shows your trend per week and when you reach your goal at this pace.</p><ul class="feat-bullets"><li>Weekly trend instead of daily swings</li><li>Goal with an estimated date</li><li>Body fat and lean mass next to your weight</li></ul></div>
+      <div class="feat-phone-wrap"><div class="iphone lg"><div class="iphone-di"></div><div class="iphone-inner"><picture><source type="image/webp" srcset="assets/fitdata-40/en/Nutrition_Weight-600.webp 600w, assets/fitdata-40/en/Nutrition_Weight-1200.webp 1200w" sizes="(max-width: 600px) 70vw, 320px"><img src="assets/fitdata-40/en/Nutrition_Weight-600.png" width="600" height="1304" alt="Weight trend per week with history" loading="lazy" decoding="async"></picture></div></div></div>
     </section>
   </div>
 </div>
 <section class="detail-section">
   <div class="detail-inner">
-    <div class="detail-header">
-      <h2>
-        From your daily view to the details.
-      </h2>
-      <p>
-        See your recent activity, review a meal, and follow your weight trend.
-      </p>
-    </div>
-    <div class="current-gallery">
-      <div>
-        <div class="iphone lg">
-          <div class="iphone-di">
-          </div>
-          <div class="iphone-inner">
-            <picture>
-              <source type="image/webp" srcset="assets/fitdata-2026/en/Home_Summary-600.webp 600w, assets/fitdata-2026/en/Home_Summary-1200.webp 1200w" sizes="(max-width: 600px) 70vw, 320px">
-              <img src="assets/fitdata-2026/en/Home_Summary-600.png" width="600" height="1304" alt="Activity overview with seven-day steps chart" loading="lazy" decoding="async">
-            </picture>
-          </div>
-        </div>
-      </div>
-      <div>
-        <div class="iphone lg">
-          <div class="iphone-di">
-          </div>
-          <div class="iphone-inner">
-            <picture>
-              <source type="image/webp" srcset="assets/fitdata-2026/en/Nutrition_Day-600.webp 600w, assets/fitdata-2026/en/Nutrition_Day-1200.webp 1200w" sizes="(max-width: 600px) 70vw, 320px">
-              <img src="assets/fitdata-2026/en/Nutrition_Day-600.png" width="600" height="1304" alt="Daily food diary organized by meal" loading="lazy" decoding="async">
-            </picture>
-          </div>
-        </div>
-      </div>
-      <div>
-        <div class="iphone lg">
-          <div class="iphone-di">
-          </div>
-          <div class="iphone-inner">
-            <picture>
-              <source type="image/webp" srcset="assets/fitdata-2026/en/Nutrition_Weight-600.webp 600w, assets/fitdata-2026/en/Nutrition_Weight-1200.webp 1200w" sizes="(max-width: 600px) 70vw, 320px">
-              <img src="assets/fitdata-2026/en/Nutrition_Weight-600.png" width="600" height="1304" alt="Weight history and body metric chart" loading="lazy" decoding="async">
-            </picture>
-          </div>
-        </div>
-      </div>
-    </div>
+    <div class="detail-header"><h2>From your day to the details.</h2><p>Your steps compared with usual, your nutrition day and your workouts.</p></div>
+    <div class="current-gallery"><div><div class="iphone lg"><div class="iphone-di"></div><div class="iphone-inner"><picture><source type="image/webp" srcset="assets/fitdata-40/en/Activity_Steps-600.webp 600w, assets/fitdata-40/en/Activity_Steps-1200.webp 1200w" sizes="(max-width: 600px) 70vw, 320px"><img src="assets/fitdata-40/en/Activity_Steps-600.png" width="600" height="1304" alt="Today’s steps compared with a typical day" loading="lazy" decoding="async"></picture></div></div></div><div><div class="iphone lg"><div class="iphone-di"></div><div class="iphone-inner"><picture><source type="image/webp" srcset="assets/fitdata-40/en/Nutrition_Home-600.webp 600w, assets/fitdata-40/en/Nutrition_Home-1200.webp 1200w" sizes="(max-width: 600px) 70vw, 320px"><img src="assets/fitdata-40/en/Nutrition_Home-600.png" width="600" height="1304" alt="Nutrition day with calories, macros and weight history" loading="lazy" decoding="async"></picture></div></div></div><div><div class="iphone lg"><div class="iphone-di"></div><div class="iphone-inner"><picture><source type="image/webp" srcset="assets/fitdata-40/en/Workout_Home-600.webp 600w, assets/fitdata-40/en/Workout_Home-1200.webp 1200w" sizes="(max-width: 600px) 70vw, 320px"><img src="assets/fitdata-40/en/Workout_Home-600.png" width="600" height="1304" alt="Training tab with training form and your plans" loading="lazy" decoding="async"></picture></div></div></div></div>
   </div>
 </section>
 <section class="duo-section" id="iphone-duo">
@@ -903,12 +584,13 @@
 <div class="faq-wrap" id="faq">
   <span class="label-tag">FAQ</span>
   <h2>Common questions</h2>
-<details class="fq"><summary>What can I use offline?</summary><div class="fqb">Saved plans, workout logging, cached food search, and your local diary are available offline. Synchronization, cloud AI, and uncached product lookups need a connection.</div></details>
-<details class="fq"><summary>What&#x27;s included in FitData Pro?</summary><div class="fqb">Pro adds a larger monthly AI allowance and premium planning and analysis features. Meal photo recognition is a Pro feature with a limited free trial. See the subscription screen in the app for current limits and offers.</div></details>
-<details class="fq"><summary>Can I track food and weight?</summary><div class="fqb">Yes. Log foods and meals, review calories and macros, set nutrition targets, and follow your weight history. AI suggestions are reviewed before saving.</div></details>
-<details class="fq"><summary>How does Apple Health integration work?</summary><div class="fqb">With your permission, FitData reads supported activity and health data and saves workouts and nutrition entries to Apple Health. Available data depends on your permissions and recording devices.</div></details>
-<details class="fq"><summary>How does AI processing work?</summary><div class="fqb">Cloud chat and meal photo recognition use Google Gemini and require a connection. Some supported tasks run with Apple Intelligence when available. HealthKit measurements stay out of Gemini requests. See the Privacy Policy for details.</div></details>
-<details class="fq"><summary>Does FitData support iPhone Duo?</summary><div class="fqb">Yes. FitData 3.4 adapts its dashboards to the inner display, with related cards shown side by side. The video above shows the app running in the iPhone Duo simulator.</div></details>
+<details class="fq"><summary>What can I use offline?</summary><div class="fqb">Saved plans, workout logging, cached food search and your local diary work offline. Syncing, cloud AI and product data that isn’t cached yet need a connection.</div></details>
+<details class="fq"><summary>Do I need an account?</summary><div class="fqb">No. You can use FitData as a guest; your data then stays on your device. With an account it syncs between your devices.</div></details>
+<details class="fq"><summary>What’s included in FitData Pro?</summary><div class="fqb">Pro adds a larger monthly AI allowance and extra planning and analysis features. Meal photo recognition is a Pro feature with a limited number of free tries. See the subscription screen in the app for current limits and offers.</div></details>
+<details class="fq"><summary>Can I track nutrition and weight?</summary><div class="fqb">Yes. Log meals by photo, barcode, voice or search, check calories and macros, set goals and follow your weight trend. You review AI suggestions before saving.</div></details>
+<details class="fq"><summary>How does Apple Health work?</summary><div class="fqb">With your permission, FitData reads activity, workouts, sleep and vitals such as resting heart rate and HRV, and writes workouts, runs, weight and nutrition back. Sleep and daily form are analyzed on your iPhone.</div></details>
+<details class="fq"><summary>How are AI requests handled?</summary><div class="fqb">The coach and meal photos use Google Gemini and need a connection. Some tasks run with Apple Intelligence on your device or in Apple’s Private Cloud Compute. Health values such as sleep, resting heart rate or weight are sent to Gemini only if you explicitly agree in the app, and you can withdraw that at any time. Details are in the privacy policy.</div></details>
+<details class="fq"><summary>Does FitData support iPhone Duo?</summary><div class="fqb">Yes. FitData adapts its overviews to the inner display and shows related cards side by side. The video above shows FitData 3.4 in the iPhone Duo simulator.</div></details>
 <details class="fq"><summary>How do I cancel my subscription?</summary><div class="fqb">Manage or cancel your Pro subscription in iOS Settings → Apple Account → Subscriptions.</div></details>
 </div>
 </div>
@@ -917,7 +599,7 @@
 <div class="cta-sec">
   <span class="label-tag">Get Started</span>
   <h2>Make room<br>for your next step.</h2>
-  <p>Training, running, nutrition, and progress. Download FitData for free; explore Pro in the app.</p>
+  <p>Training, running, nutrition and recovery in one app. Download FitData for free and explore Pro in the app.</p>
   <div class="cta-btns">
     <a class="btn-cta-primary" href="https://apps.apple.com/us/app/fitdata-workout-app/id6740706351" target="_blank" rel="noopener">
       <img src="assets/Download_on_the_App_Store_Badge_US-UK_RGB_wht_092917.svg" alt="Download on the App Store" />

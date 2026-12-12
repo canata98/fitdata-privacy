@@ -1,5 +1,18 @@
 # FitData & Matchday XI website
 
+## FitData 4.0 refresh — December 12, 2026 (local, not published)
+
+Branch `fitdata-4.0-refresh`. Landing pages (DE/EN) rebuilt for 4.0: hero with a "new in 4.0"
+chip, "how it works" in three steps, a grid with the eight 4.0 highlights, eight feature rows
+(planning, active workout + Watch, running plans, run analysis with running form, form pages,
+nutrition, sleep, coach / EN weight trend), refreshed gallery and FAQ (account, Apple Health,
+AI consent). Screenshots come from `02-Screenshots/4.0` and live in `assets/fitdata-40/`, with
+sources and checksums in `assets/fitdata-40/sources.json`; social images are cropped from the
+4.0 App Store header. Privacy DE/EN follow `Agents/privacy-policy-g7-draft.md` in the app repo
+(health values in the AI chat only with consent) and list the Apple Health types 4.0 reads
+(sleep, resting heart rate, HRV, respiratory rate, VO2max). The EN coach screenshot is skipped
+because the EN capture shows German chat content.
+
 ## Published — October 16, 2026
 
 The owner authorized publication after the local review. Content commit `d23fbe8`

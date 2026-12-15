@@ -3,7 +3,7 @@
   "source": "FitData 4.0 simulator screenshots (02-Screenshots/4.0, iPhone 18 Pro, 11.12.2026); full resolution, format change only",
   "kit": {
     "path": "assets/press/fitdata-press-kit.zip",
-    "sha256": "0b6616e7aca90e6a33b3bfa1a126d609ca55043ebbd1f1837b3046a0e3143279",
+    "sha256": "03fb1ecd6c3531b30562eff0517739e519855526ac288d7172b7a4879a893c0e",
     "contents": "Screenshots EN/DE (the JPEGs below), FitData-AppIcon-1024.png (same file as assets/FitData_AppIcon-iOS-Default-1024x1024@1x.png), FitData-Fact-Sheet-EN.txt, FitData-Fact-Sheet-DE.txt"
   },
   "assets": [

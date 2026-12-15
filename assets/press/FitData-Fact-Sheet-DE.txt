@@ -14,6 +14,8 @@ Website            https://fitdata.app/index-de.html
 Pressebereich      https://fitdata.app/press-de.html
 Kontakt            support@fitdata.app
 Instagram          @fitdata.app
+X                  @FitDataApp (https://x.com/FitDataApp)
+LinkedIn           Can Ata, https://www.linkedin.com/in/can-ata-459205292/
 
 EIN SATZ
 FitData ist ein Tracker für Krafttraining, Laufen und Ernährung auf iPhone und

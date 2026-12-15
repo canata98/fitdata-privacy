@@ -30,6 +30,7 @@ LANG = {
         "blog_nav": "blog-en.html",
         "alt_overview": "blog-de.html",
         "support": "support-en.html",
+        "press": "press.html",
         "privacy": "privacy-en.html",
         "terms": "terms-en.html",
         "imprint": "imprint-en.html",
@@ -54,6 +55,7 @@ LANG = {
         "footer_app": "App",
         "footer_legal": "Legal",
         "footer_support": "Support",
+        "footer_press": "Press",
         "footer_privacy": "Privacy Policy",
         "footer_terms": "Terms of Use",
         "footer_imprint": "Imprint",
@@ -76,6 +78,7 @@ LANG = {
         "blog_nav": "blog-de.html",
         "alt_overview": "blog-en.html",
         "support": "support.html",
+        "press": "press-de.html",
         "privacy": "privacy-de.html",
         "terms": "terms-de.html",
         "imprint": "impressum-de.html",
@@ -100,6 +103,7 @@ LANG = {
         "footer_app": "App",
         "footer_legal": "Rechtliches",
         "footer_support": "Support",
+        "footer_press": "Presse",
         "footer_privacy": "Datenschutz",
         "footer_terms": "Nutzungsbedingungen",
         "footer_imprint": "Impressum",
@@ -411,7 +415,7 @@ def render_article(post: dict, alt_lang_post: dict | None) -> str:
     </div>
     <div class="fcol"><h4>{cfg['footer_app']}</h4><a href="https://apps.apple.com/us/app/fitdata-workout-app/id6740706351" target="_blank" rel="noopener">{cfg['nav_download']}</a><a href="../{cfg['index']}#features">{cfg['nav_features']}</a><a href="../{cfg['blog_nav']}">{cfg['nav_blog']}</a><a href="../{cfg['index']}#faq">{cfg['nav_faq']}</a></div>
     <div class="fcol"><h4>{cfg['footer_legal']}</h4><a href="../{cfg['privacy']}">{cfg['footer_privacy']}</a><a href="../{cfg['terms']}">{cfg['footer_terms']}</a><a href="../{cfg['imprint']}">{cfg['footer_imprint']}</a><a data-app-switch href="../matchdayxi/{'index-de.html' if lang == 'de' else 'index.html'}">Matchday XI →</a></div>
-    <div class="fcol"><h4>{cfg['footer_support']}</h4><a href="../{cfg['support']}">{cfg['nav_support']}</a></div>
+    <div class="fcol"><h4>{cfg['footer_support']}</h4><a href="../{cfg['support']}">{cfg['nav_support']}</a><a href="../{cfg['press']}">{cfg['footer_press']}</a></div>
   </div>
   <div class="fbot">
     <p>{cfg['footer_rights']}</p>

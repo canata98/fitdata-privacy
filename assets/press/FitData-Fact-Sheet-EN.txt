@@ -1,0 +1,64 @@
+FitData — Fact sheet (December 2026)
+
+App Store name   Workout Tracker - FitData
+Developer        Can Ata, independent developer, Germany
+Platforms        iPhone and Apple Watch
+Available since  October 2025
+Current version  4.0 (December 13, 2026)
+Price            Free. FitData Pro subscription with a 7-day free trial.
+Languages        English, German, Spanish, French, Portuguese (Brazil),
+                 Japanese, Simplified Chinese
+Category         Health & Fitness
+App Store        https://apps.apple.com/app/id6740706351
+Website          https://fitdata.app
+Press kit        https://fitdata.app/press.html
+Contact          support@fitdata.app
+Instagram        @fitdata.app
+
+ONE SENTENCE
+FitData is a workout, running and nutrition tracker for iPhone and Apple
+Watch, built by independent developer Can Ata in Germany.
+
+SHORT
+FitData brings strength training, running and nutrition together in one app
+for iPhone and Apple Watch. Plan workouts and runs, log your sets on the
+wrist, and record food by photo, barcode or voice. Training form, running form
+and nutrition balance show at a glance where you stand. FitData works offline,
+syncs with Apple Health and is available in seven languages. It is free to
+download, with an optional Pro subscription.
+
+LONG
+Can Ata lifts and runs, and for years that meant two apps that never talked
+to each other. FitData is the app he built for himself as a solo developer in
+Germany: strength training, running and nutrition in one place, on iPhone and
+Apple Watch, working offline.
+
+Plans for the gym and structured runs live side by side. During a workout or
+a run the Apple Watch works on its own, with Live Activities on the iPhone.
+Food goes in by photo, barcode, voice or search. Since version 4.0, form pages
+for training, running and nutrition show with a monthly calendar where you
+stand, and every standard exercise comes with a demo that works offline. A
+coach chat that knows your own training answers questions and drafts plans;
+photograph a training plan and it becomes an editable plan in the app.
+
+FitData is available in seven languages. It is free to download; FitData Pro
+adds a larger AI allowance and more analysis, with a 7-day free trial.
+
+NEW IN 4.0 (December 2026)
+- Form pages: training form, running form and nutrition balance, each with
+  tabs, a monthly calendar and an animated scene for each state
+- Nutrition day and weight trend against your goal
+- Log food by voice, or in pieces, slices, spoons and glasses
+- Demos for every standard exercise, offline and without stopping your music
+- Coach chat with dictation and search
+- Widgets, Control Center controls, Siri and Spotlight, compact or detailed
+  Live Activity
+
+USING THESE MATERIALS
+You may use the screenshots and the app icon to write about or show FitData.
+Please don't alter the app's interface in the screenshots. Show devices only
+in Apple's official product images.
+
+Apple, the Apple logo, iPhone and Apple Watch are trademarks of Apple Inc.,
+registered in the U.S. and other countries and regions. App Store is a
+service mark of Apple Inc.

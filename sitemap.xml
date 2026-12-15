@@ -26,6 +26,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fitdata.app/blog-en.html"/>
   </url> -->
   <url>
+    <loc>https://fitdata.app/press.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fitdata.app/press.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://fitdata.app/press-de.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fitdata.app/press.html"/>
+  </url>
+  <url>
+    <loc>https://fitdata.app/press-de.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fitdata.app/press.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://fitdata.app/press-de.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fitdata.app/press.html"/>
+  </url>
+  <url>
     <loc>https://fitdata.app/support-en.html</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://fitdata.app/support-en.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://fitdata.app/support.html"/>

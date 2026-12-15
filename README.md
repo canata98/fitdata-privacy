@@ -32,6 +32,16 @@ retention or data/media-rights checks documented in the refresh report.
 Static HTML/CSS/JavaScript, with German and English pages. No application build,
 Node dependencies or additional hosting service is required.
 
+## Press page — December 15, 2026
+
+`press.html` (EN) and `press-de.html` (DE): facts, boilerplate in three lengths, what's new in 4.0,
+eight 4.0 screenshots (thumbnails reuse `assets/fitdata-40`, downloads are full-resolution JPEGs in
+`assets/press/en|de`), app icon, developer, an offer for reviewers and creators, contact.
+`assets/press/fitdata-press-kit.zip` bundles the screenshots (EN/DE), the icon and both fact sheets;
+`assets/press/sources.json` records sources and checksums. Styles: `assets/press.css`.
+The footer's Support/Hilfe column links the press page on every FitData page and in the blog template.
+No founder portrait and no video clips yet; add them to the kit when they exist.
+
 ## Local preview
 
 From this repository:

@@ -1,0 +1,187 @@
+{
+  "updated": "2026-12-15",
+  "source": "FitData 4.0 simulator screenshots (02-Screenshots/4.0, iPhone 18 Pro, 11.12.2026); full resolution, format change only",
+  "kit": {
+    "path": "assets/press/fitdata-press-kit.zip",
+    "sha256": "40933fc9f8358b6c35103d57432963e37513f183eb5922ff39fab6452448381d",
+    "contents": "Screenshots EN/DE (the JPEGs below), FitData-AppIcon-1024.png (same file as assets/FitData_AppIcon-iOS-Default-1024x1024@1x.png), FitData-Fact-Sheet-EN.txt, FitData-Fact-Sheet-DE.txt"
+  },
+  "assets": [
+    {
+      "source": "/Users/canata/FitData - Weiteres/02-Screenshots/4.0/01-Home/DE/Home_Overview_DE.png",
+      "source_sha256": "9f3e28cd2cda4969ff2a68e583cd82dec8e5f6181efac0178ca14a1045b2633e",
+      "language": "de",
+      "screen": "Home_Overview",
+      "output": {
+        "path": "assets/press/de/FitData-Home_Overview-DE.jpg",
+        "sha256": "ac4fcb604e0a58d6927663b9c15021ebef18b037379607f0ae6b409fde604125",
+        "format": "JPEG quality 90, 1206 x 2622, converted with sips, no other changes"
+      }
+    },
+    {
+      "source": "/Users/canata/FitData - Weiteres/02-Screenshots/4.0/05-Ernaehrung/DE/Nutrition_AddFood_DE.png",
+      "source_sha256": "d483d5ac4168e32795a80988fe1c62a88000a48d8169221da70db9bdb7f47df9",
+      "language": "de",
+      "screen": "Nutrition_AddFood",
+      "output": {
+        "path": "assets/press/de/FitData-Nutrition_AddFood-DE.jpg",
+        "sha256": "77af8dc867621f9cce01d7327215b60f40ab7aa58c43b25ea6c424f8d9866acc",
+        "format": "JPEG quality 90, 1206 x 2622, converted with sips, no other changes"
+      }
+    },
+    {
+      "source": "/Users/canata/FitData - Weiteres/02-Screenshots/4.0/05-Ernaehrung/DE/Nutrition_Home_DE.png",
+      "source_sha256": "a061a801599b5c8affad2a2feddc60cc70a0f1a8f745e5a2cff2b91aeed411a9",
+      "language": "de",
+      "screen": "Nutrition_Home",
+      "output": {
+        "path": "assets/press/de/FitData-Nutrition_Home-DE.jpg",
+        "sha256": "48199dca80121ab15c8d1ee13dbf934e03eb1c33c88bc09815e2421167eba5ba",
+        "format": "JPEG quality 90, 1206 x 2622, converted with sips, no other changes"
+      }
+    },
+    {
+      "source": "/Users/canata/FitData - Weiteres/02-Screenshots/4.0/04-Lauf/DE/Run_Detail1_DE.png",
+      "source_sha256": "93e068dfe0d1b369639b482b10fad9595371693ba425a2b9a9f4b9f85b1e439b",
+      "language": "de",
+      "screen": "Run_Detail1",
+      "output": {
+        "path": "assets/press/de/FitData-Run_Detail1-DE.jpg",
+        "sha256": "ede91970dbccdc6f82650d0cabcfa5990d916b784fff56222bc96061d7a8181f",
+        "format": "JPEG quality 90, 1206 x 2622, converted with sips, no other changes"
+      }
+    },
+    {
+      "source": "/Users/canata/FitData - Weiteres/02-Screenshots/4.0/04-Lauf/DE/Run_RunPlan_DE.png",
+      "source_sha256": "994ad40bcb87d93ef43b638553970647ae50288e2d0b99c86e960cadefc28503",
+      "language": "de",
+      "screen": "Run_RunPlan",
+      "output": {
+        "path": "assets/press/de/FitData-Run_RunPlan-DE.jpg",
+        "sha256": "3721f826afcad16b23b40ea388bc9e458dfa4116c7a60bb52d180eec58952c21",
+        "format": "JPEG quality 90, 1206 x 2622, converted with sips, no other changes"
+      }
+    },
+    {
+      "source": "/Users/canata/FitData - Weiteres/02-Screenshots/4.0/02-Form/DE/TrainingForm_Overview2_DE.png",
+      "source_sha256": "ba742b1ec0e5087543d391fa6de2a2e517706a5a7ca5a9e9ad1563dead4e3bf1",
+      "language": "de",
+      "screen": "TrainingForm_Overview2",
+      "output": {
+        "path": "assets/press/de/FitData-TrainingForm_Overview2-DE.jpg",
+        "sha256": "2f82bef8c6f902e530cd7bb2e9373bba722819ba88da1d449d7662f1527ecd9a",
+        "format": "JPEG quality 90, 1206 x 2622, converted with sips, no other changes"
+      }
+    },
+    {
+      "source": "/Users/canata/FitData - Weiteres/02-Screenshots/4.0/03-Training/DE/Workout_Active2_DE.png",
+      "source_sha256": "612e5acf8680a76f9d14519956eba29db442d380019348fe522475a09dbb8aa0",
+      "language": "de",
+      "screen": "Workout_Active2",
+      "output": {
+        "path": "assets/press/de/FitData-Workout_Active2-DE.jpg",
+        "sha256": "57e8ebe02acec5c5f72e5fb098a2f54999cf60ffc265d308d1a039c6c9827b99",
+        "format": "JPEG quality 90, 1206 x 2622, converted with sips, no other changes"
+      }
+    },
+    {
+      "source": "/Users/canata/FitData - Weiteres/02-Screenshots/4.0/03-Training/DE/Workout_Plan_DE.png",
+      "source_sha256": "915be6955c5bae3fc5a1f776a39a1abb9c885e76f95c5b28bc16353c9b4a8a71",
+      "language": "de",
+      "screen": "Workout_Plan",
+      "output": {
+        "path": "assets/press/de/FitData-Workout_Plan-DE.jpg",
+        "sha256": "a4ef3fd0f8886f2836f97b7f05879ee8b05b1f9bc54c3e6818783d90dd4db9e5",
+        "format": "JPEG quality 90, 1206 x 2622, converted with sips, no other changes"
+      }
+    },
+    {
+      "source": "/Users/canata/FitData - Weiteres/02-Screenshots/4.0/01-Home/EN/Home_Overview_EN.png",
+      "source_sha256": "90a761a953ed39360aa510b8dae06f33ecd479541022ac73ebf2eacca6f79e54",
+      "language": "en",
+      "screen": "Home_Overview",
+      "output": {
+        "path": "assets/press/en/FitData-Home_Overview-EN.jpg",
+        "sha256": "af55b4fa586a15ffbff0c85da828106b6c1a1131723264ab5ae29896fbababcb",
+        "format": "JPEG quality 90, 1206 x 2622, converted with sips, no other changes"
+      }
+    },
+    {
+      "source": "/Users/canata/FitData - Weiteres/02-Screenshots/4.0/05-Ernaehrung/EN/Nutrition_AddFood_EN.png",
+      "source_sha256": "8ffb0a2208f0dcbb71fb903e6c89bf74682f44c39371b72f37619b9a0fff881b",
+      "language": "en",
+      "screen": "Nutrition_AddFood",
+      "output": {
+        "path": "assets/press/en/FitData-Nutrition_AddFood-EN.jpg",
+        "sha256": "53b4822d4f4aca3fc58b72b14626fab72ec54f50c1b826e0a84406b7cad1409d",
+        "format": "JPEG quality 90, 1206 x 2622, converted with sips, no other changes"
+      }
+    },
+    {
+      "source": "/Users/canata/FitData - Weiteres/02-Screenshots/4.0/05-Ernaehrung/EN/Nutrition_Home_EN.png",
+      "source_sha256": "9a775d24ec6e43d4a665069ee4872119e7b84dd586a39776516ba7cd24878e8e",
+      "language": "en",
+      "screen": "Nutrition_Home",
+      "output": {
+        "path": "assets/press/en/FitData-Nutrition_Home-EN.jpg",
+        "sha256": "fc5d4a030bcad8fde80b8ca57731ccc2199b821ee5c70a28a08b65d8617f03ef",
+        "format": "JPEG quality 90, 1206 x 2622, converted with sips, no other changes"
+      }
+    },
+    {
+      "source": "/Users/canata/FitData - Weiteres/02-Screenshots/4.0/04-Lauf/EN/Run_Detail1_EN.png",
+      "source_sha256": "1dff1c73dcaa68320cdb5cfacfc5a4dafdca6786207864d3c4ed959d0d01f6de",
+      "language": "en",
+      "screen": "Run_Detail1",
+      "output": {
+        "path": "assets/press/en/FitData-Run_Detail1-EN.jpg",
+        "sha256": "6b0212c54da41cdecdb0d01aea1c03881b745bb90d9e8eace4e8b95335e85715",
+        "format": "JPEG quality 90, 1206 x 2622, converted with sips, no other changes"
+      }
+    },
+    {
+      "source": "/Users/canata/FitData - Weiteres/02-Screenshots/4.0/04-Lauf/EN/Run_RunPlan_EN.png",
+      "source_sha256": "59104428313bb8b987ce5c84f2ed67fe9ea36c1acc6fd7dcb8b2755fd75ed0c4",
+      "language": "en",
+      "screen": "Run_RunPlan",
+      "output": {
+        "path": "assets/press/en/FitData-Run_RunPlan-EN.jpg",
+        "sha256": "cd71239def0208178ba873b4ca465a6dae36951c4cd8edfda17509f69b291286",
+        "format": "JPEG quality 90, 1206 x 2622, converted with sips, no other changes"
+      }
+    },
+    {
+      "source": "/Users/canata/FitData - Weiteres/02-Screenshots/4.0/02-Form/EN/TrainingForm_Overview2_EN.png",
+      "source_sha256": "461a3a7dc8cc8976ba892812a56be5a75d485f15f0af978353781bb2079d67d6",
+      "language": "en",
+      "screen": "TrainingForm_Overview2",
+      "output": {
+        "path": "assets/press/en/FitData-TrainingForm_Overview2-EN.jpg",
+        "sha256": "4597a4c39feb5c3b36270d570315f2dd9771755c297e822a9972d0891532ed26",
+        "format": "JPEG quality 90, 1206 x 2622, converted with sips, no other changes"
+      }
+    },
+    {
+      "source": "/Users/canata/FitData - Weiteres/02-Screenshots/4.0/03-Training/EN/Workout_Active2_EN.png",
+      "source_sha256": "a3542429ac22caff91e492d22c53418a3ef8dca9b376636278078f6133d99239",
+      "language": "en",
+      "screen": "Workout_Active2",
+      "output": {
+        "path": "assets/press/en/FitData-Workout_Active2-EN.jpg",
+        "sha256": "980fb7a720c9b5753972b8c1f2fd25077c8ba3e2a0977a9a90010df7188d47fe",
+        "format": "JPEG quality 90, 1206 x 2622, converted with sips, no other changes"
+      }
+    },
+    {
+      "source": "/Users/canata/FitData - Weiteres/02-Screenshots/4.0/03-Training/EN/Workout_Plan_EN.png",
+      "source_sha256": "805e7b112dff17c3f0795d0da2a20debec1bd00a5b80edb630103f439b718bee",
+      "language": "en",
+      "screen": "Workout_Plan",
+      "output": {
+        "path": "assets/press/en/FitData-Workout_Plan-EN.jpg",
+        "sha256": "de8d7ed45c475c1640ac04ba213bf265a2f273e30cd1450801df3c73f3b542e5",
+        "format": "JPEG quality 90, 1206 x 2622, converted with sips, no other changes"
+      }
+    }
+  ]
+}
